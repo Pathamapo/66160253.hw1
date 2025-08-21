@@ -1,57 +1,35 @@
 [
-  {
-    "id": "book-002",
-    "title": "To Kill a Mockingbird",
-    "isbn": "978-0-06-112008-4",
-    "authorId": "author-002",
-    "categoryId": "category-001",
-    "publishedYear": 1960,
-    "availableCopies": 2,
-    "totalCopies": 4,
-    "createdAt": "2024-08-14T10:31:00.000Z"
-  },
-  {
-    "id": "book-003",
-    "title": "1984",
-    "isbn": "978-0-452-28423-4",
-    "authorId": "author-003",
-    "categoryId": "category-002",
-    "publishedYear": 1949,
-    "availableCopies": 1,
-    "totalCopies": 3,
-    "createdAt": "2024-08-14T10:32:00.000Z"
-  },
-  {
-    "id": "book-df2c8a51-5e02-4e49-ae93-282a53ea98ea",
-    "title": "The Hobbit",
-    "authorId": "author-001",
-    "categoryId": "category-001",
-    "isbn": "978-0-345-33968-3",
-    "publishedYear": 1937,
-    "availableCopies": 4,
-    "totalCopies": 5,
-    "createdAt": "2025-08-21T11:10:57.721Z"
-  },
-  {
-    "id": "book-f3444336-50b9-417e-8975-167f30520152",
-    "title": "The Hobbit",
-    "authorId": "author-001",
-    "categoryId": "category-001",
-    "isbn": "978-0-345-33968-3",
-    "publishedYear": 1937,
-    "availableCopies": 4,
-    "totalCopies": 5,
-    "createdAt": "2025-08-21T11:12:37.742Z"
-  },
-  {
-    "id": "book-c79e3252-d68b-4e42-ab6b-981be02818ae",
-    "title": "The Hobbit",
-    "authorId": "author-001",
-    "categoryId": "category-001",
-    "isbn": "978-0-345-33968-3",
-    "publishedYear": 1937,
-    "availableCopies": 4,
-    "totalCopies": 5,
-    "createdAt": "2025-08-21T11:17:18.255Z"
-  }
+{
+"id": "book-001",
+"title": "The Great Gatsby",
+"isbn": "978-0-7432-7356-5",
+"authorId": "author-001",
+"categoryId": "category-001",
+"publishedYear": 1925,
+"availableCopies": 3,
+"totalCopies": 5,
+"createdAt": "2024-08-14T10:30:00.000Z"
+},
+{
+"id": "book-002",
+"title": "To Kill a Mockingbird",
+"isbn": "978-0-06-112008-4",
+"authorId": "author-002",
+"categoryId": "category-001",
+"publishedYear": 1960,
+"availableCopies": 2,
+"totalCopies": 4,
+"createdAt": "2024-08-14T10:31:00.000Z"
+},
+{
+"id": "book-003",
+"title": "1984",
+"isbn": "978-0-452-28423-4",
+"authorId": "author-003",
+"categoryId": "category-002",
+"publishedYear": 1949,
+"availableCopies": 1,
+"totalCopies": 3,
+"createdAt": "2024-08-14T10:32:00.000Z"
+}
 ]
