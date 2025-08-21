@@ -1,7 +1,6 @@
 const { v4: uuidv4 } = require('uuid');
 const Book = require('../models/booksModel');
 
-// GET all books + filter
 exports.getAll = (req, res) => {
   let books = Book.readData();
   const { author, category } = req.query;
@@ -17,7 +16,6 @@ exports.getAll = (req, res) => {
   });
 };
 
-// GET book by ID
 exports.getById = (req, res) => {
   const books = Book.readData();
   const book = books.find(b => b.id === req.params.id);
@@ -33,7 +31,6 @@ exports.getById = (req, res) => {
   res.json({ success: true, data: book });
 };
 
-// CREATE book
 exports.create = (req, res) => {
   const { title, authorId, categoryId, isbn, publishedYear, availableCopies, totalCopies } = req.body;
   if (!title || !authorId || !categoryId) {
@@ -63,7 +60,6 @@ exports.create = (req, res) => {
   res.status(201).json({ success: true, message: "Book created", data: newBook });
 };
 
-// UPDATE book
 exports.update = (req, res) => {
   const books = Book.readData();
   const index = books.findIndex(b => b.id === req.params.id);
@@ -78,7 +74,6 @@ exports.update = (req, res) => {
   res.json({ success: true, message: "Book updated", data: books[index] });
 };
 
-// DELETE book
 exports.delete = (req, res) => {
   const books = Book.readData();
   const index = books.findIndex(b => b.id === req.params.id);

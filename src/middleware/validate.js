@@ -1,4 +1,3 @@
-// สำหรับ Books
 function validateBook(req, res, next) {
   const { title, authorId, categoryId } = req.body;
   if (!title || !authorId || !categoryId) {
@@ -11,7 +10,6 @@ function validateBook(req, res, next) {
   next();
 }
 
-// สำหรับ Authors
 function validateAuthor(req, res, next) {
   const { name } = req.body;
   if (!name) {
@@ -24,7 +22,6 @@ function validateAuthor(req, res, next) {
   next();
 }
 
-// สำหรับ Categories
 function validateCategory(req, res, next) {
   const { name } = req.body;
   if (!name) {

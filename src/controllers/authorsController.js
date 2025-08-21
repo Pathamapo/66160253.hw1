@@ -1,7 +1,6 @@
 const { v4: uuidv4 } = require('uuid');
 const Author = require('../models/authorsModel');
 
-// GET all authors
 exports.getAll = (req, res) => {
   const authors = Author.readData();
   res.json({
@@ -12,7 +11,6 @@ exports.getAll = (req, res) => {
   });
 };
 
-// GET author by ID
 exports.getById = (req, res) => {
   const authors = Author.readData();
   const author = authors.find(a => a.id === req.params.id);
@@ -28,7 +26,6 @@ exports.getById = (req, res) => {
   res.json({ success: true, data: author });
 };
 
-// CREATE author
 exports.create = (req, res) => {
   const { name, birthYear, nationality, biography } = req.body;
   if (!name) {
@@ -55,7 +52,6 @@ exports.create = (req, res) => {
   res.status(201).json({ success: true, message: "Author created", data: newAuthor });
 };
 
-// UPDATE author
 exports.update = (req, res) => {
   const authors = Author.readData();
   const index = authors.findIndex(a => a.id === req.params.id);
@@ -70,7 +66,6 @@ exports.update = (req, res) => {
   res.json({ success: true, message: "Author updated", data: authors[index] });
 };
 
-// DELETE author
 exports.delete = (req, res) => {
   const authors = Author.readData();
   const index = authors.findIndex(a => a.id === req.params.id);

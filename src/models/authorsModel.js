@@ -3,7 +3,8 @@ const path = require('path');
 const filePath = path.join(__dirname, '../../data/authors.json');
 
 function readData() {
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  const data = fs.readFileSync(filePath, 'utf-8');
+  return JSON.parse(data);
 }
 
 function writeData(data) {
